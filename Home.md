@@ -7,7 +7,7 @@ Bienvenido al wiki de Hire Hive!
 
 # Reportes
 
-## Actividades
+## 1. Actividades
 
 1. [Funcionalidades interesantes](Funcionalidades.md)
 2. [Pantallazos](Pantallazos.md)
