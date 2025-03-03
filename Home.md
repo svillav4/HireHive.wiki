@@ -1,4 +1,16 @@
-Bienvenido al wiki de Hire Hive!
+# Bienvenido a Hire Hive!
+
+## Acerca de nosotros:
+
+HireHive es una aplicación web de freelancing que conecta a clientes con profesionales independientes de diversas áreas con servicios predefinidos y específicos a precios fijos.
+
+## Conócenos:
+HireHive es desarrollado actualmente por:
+1. [Juan José Botero García](https://github.com/JuanJoseBotero)
+2. [Mateo García Carreño](https://github.com/mgarciac10)
+3. [Samuel Villa Valencia](https://github.com/svillav4)
+
+Como proyecto para la materia de tópicos especiales en ingeniería de software el cual hace parte del [pregrado en ingeniería de sistemas](https://www.eafit.edu.co/programas-academicos/pregrados/ingenieria-sistemas/plan-estudios/Paginas/inicio.aspx) en [universidad EAFIT](https://www.eafit.edu.co).
 
 # Entregables
  
