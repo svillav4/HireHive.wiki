@@ -7,7 +7,12 @@ Bienvenido al wiki de Hire Hive!
 
 # Reportes
 
-## Actividades
+## 1. Implementacion en Django
 
-1. [Funcionalidades interesantes](Funcionalidades.md)
-2. [Pantallazos](Pantallazos.md)
+1. [Guia de estilo de programación](Estilos.md)
+2. [Reglas de programación](Reglas.md)
+
+## 2. Actividades
+
+2. [Funcionalidades interesantes](Funcionalidades.md)
+3. [Pantallazos](Pantallazos.md)
