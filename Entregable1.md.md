@@ -18,6 +18,7 @@ El objetivo de esta plataforma es crear una tienda accesible en la que los freel
 Al centrarse en los microservicios, la plataforma está dirigida tanto a los trabajadores autónomos (freelancers) que quieren monetizar sus habilidades de forma eficiente, como a los clientes que necesitan resultados rápidos y de alta calidad sin largas negociaciones.
 
 # 3. Diagrama de clases
-![ProjectClassDiagram drawio (1)](https://github.com/user-attachments/assets/f0c5dfee-dd0f-4492-b32d-6f27c89ab36b)
+![Diagramas-Diagrama de Clases drawio](https://github.com/user-attachments/assets/66b23955-a1ce-4399-a5e2-ff3677c1fa46)
 
 # 4. Diagrama de arquitectura
+![Diagramas-Diagrama de Arquitectura MVT drawio](https://github.com/user-attachments/assets/bbd29b3e-8240-43d5-bb19-6d39ec9d84f0)
