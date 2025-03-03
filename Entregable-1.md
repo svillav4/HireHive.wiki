@@ -13,7 +13,7 @@ Table of Contents
 
 # 2. Modelo verbal definitivo
 ## Objetivo
-El objetivo de esta plataforma es crear una tienda accesible en la que los freelancers puedan ofrecer servicios predefinidos y específicos (microservicios) a precios fijos. A diferencia de las plataformas de freelancers tradicionales que se centran en contratos a largo plazo o propuestas personalizadas, esta tienda hará énfasis en la velocidad, la claridad y la simplicidad, lo que facilitará a los clientes la búsqueda y la compra de servicios al instante. 
+El objetivo de esta plataforma es crear una tienda accesible en la que los freelancers puedan ofrecer servicios predefinidos y específicos El objetivo de esta plataforma es crear una tienda accesible en la que los freelancers puedan ofrecer servicios predefinidos y específicos (microservicios) a precios fijos. A diferencia de las plataformas de freelancers tradicionales que se centran en contratos a largo plazo o propuestas personalizadas, esta tienda hará énfasis en la velocidad, la claridad y la simplicidad, permitiendo un acceso ágil a una amplia variedad de microservicios en múltiples áreas.
 
 Al centrarse en los microservicios, la plataforma está dirigida tanto a los trabajadores autónomos (freelancers) que quieren monetizar sus habilidades de forma eficiente, como a los clientes que necesitan resultados rápidos y de alta calidad sin largas negociaciones.
 
