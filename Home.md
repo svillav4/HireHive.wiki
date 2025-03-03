@@ -14,7 +14,7 @@ Como proyecto para la materia de tópicos especiales en ingeniería de software 
 
 # Entregables
  
-1. [Entregable 1: Arquitectura MVC](Entregable1.md)
+1. [Entregable 1: Arquitectura MVC](https://github.com/svillav4/HireHive/wiki/Entregable-1)
 2. [Entregable 2](Entregable2.md)
 
 # Reportes
