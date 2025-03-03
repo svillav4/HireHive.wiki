@@ -1,4 +1,4 @@
-Bienvenido al wiki de Hire Hive!
+Bienvenido al wiki de HireHive!
 
 # Entregables
  
