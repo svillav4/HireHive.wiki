@@ -1,4 +1,4 @@
-# Bienvenido a Hire Hive!
+# Bienvenido a HireHive!
 
 ## Acerca de nosotros:
 
