@@ -21,4 +21,4 @@ Al centrarse en los microservicios, la plataforma está dirigida tanto a los tra
 ![Diagramas-Diagrama de Clases drawio (2)](https://github.com/user-attachments/assets/3b119c5a-8822-48a1-ba7d-c4d5b1cb8f47)
 
 # 4. Diagrama de arquitectura
-![Diagramas-Diagrama de Arquitectura MVT drawio](https://github.com/user-attachments/assets/7099ff48-a94e-4322-b31e-0c29eed5fd18)
+![Diagramas-Diagrama de Arquitectura MVT drawio (4)](https://github.com/user-attachments/assets/12884920-b7f5-4ea3-b5c1-fb749be2688c)
