@@ -22,7 +22,7 @@ Como proyecto para la materia de tópicos especiales en ingeniería de software 
 ## 1. Implementacion en Django
 
 1. [Guia de estilo de programación](#)
-2. [Reglas de programación](#)
+2. [Reglas de programación](https://github.com/svillav4/HireHive/wiki/Reglas-de-programaci%C3%B3n)
 
 ## 2. Actividades
 
