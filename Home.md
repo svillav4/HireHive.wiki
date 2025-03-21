@@ -27,4 +27,4 @@ Como proyecto para la materia de tópicos especiales en ingeniería de software 
 ## 2. Actividades
 
 2. [Funcionalidades interesantes](https://github.com/svillav4/HireHive/wiki/Funcionalidades-interesantes)
-3. [Pantallazos](#)
+3. [Pantallazos](https://github.com/svillav4/HireHive/wiki/Pantallazos)
