@@ -8,7 +8,7 @@ Permite a los usuarios filtrar los servicios disponibles por el precio, facilita
 
 ```python
     def get(self, request):
-        search = request.GET.get('search', '').strip()  # Get search query
+        search = request.GET.get('search', '').strip()
         services = Service.objects.all()
 
         # Filter services by price range
@@ -38,7 +38,7 @@ Los servicios se pueden clasificar por categorías predefinidas (por ejemplo: De
 
 ```python
     def get(self, request):
-        search = request.GET.get('search', '').strip()  # Get search query
+        search = request.GET.get('search', '').strip()
         services = Service.objects.all()
 
         # Filter services by category
@@ -73,7 +73,7 @@ Permite a los usuarios realizar búsquedas directas escribiendo el nombre del se
 
 ```python
     def get(self, request):
-        search = request.GET.get('search', '').strip()  # Get search query
+        search = request.GET.get('search', '').strip()
         services = Service.objects.all()
 
         if search:
